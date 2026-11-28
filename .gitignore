@@ -1,0 +1,19 @@
+# Build outputs
+app/build/
+build/
+.gradle/
+dist/
+local.properties
+*.iml
+.idea/
+
+# Keystores and secrets
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# OS & temporary files
+*.log
+.DS_Store
+Thumbs.db
